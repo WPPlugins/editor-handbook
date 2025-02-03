@@ -3,7 +3,7 @@
  * Plugin Name: Editor Handbook
  * Plugin URI: https://github.com/devcollaborative/editor-handbook
  * Description: Adds internal documentation for site editors.
- * Version: 2.0.3
+ * Version: 2.0.4
  * Requires at least: 6.7.1
  * Requires PHP: 8
  * Author: DevCollaborative
@@ -14,7 +14,7 @@
 
 defined( 'ABSPATH' ) or exit;
 
-define( 'EDITOR_HANDBOOK_VERSION', '2.0.3' );
+define( 'EDITOR_HANDBOOK_VERSION', '2.0.4' );
 
 /**
  * Run plugin update process on activation.
@@ -119,7 +119,7 @@ function editor_handbook_post_type() {
 		'hierarchical'          => false,
 		'menu_position'         => 3,
 		'menu_icon'   				  => 'dashicons-editor-help',
-		'show_in_admin_bar'     => false,
+		'show_in_admin_bar'     => true,
 		'show_in_nav_menus'     => false,
 		'show_in_rest'				  => true,
 		'can_export'            => true,
